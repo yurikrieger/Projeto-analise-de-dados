@@ -1,5 +1,3 @@
-# Projeto para Portfólio de Analista de Dados (Exemplo)
-
 ## Projeto: Gerenciamento de Vendas com Data Warehouse e Dashboards
 
 Este projeto foi desenvolvido para demonstrar as principais etapas do trabalho de um Analista de Dados, desde a criação de um banco de dados até a entrega de insights em forma de dashboards. O foco é em um cenário fictício de uma empresa de vendas. Abaixo estão as fases detalhadas do projeto.
